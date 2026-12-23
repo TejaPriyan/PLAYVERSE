@@ -1,0 +1,18 @@
+# PLAYVERSE
+
+> Authoritative real-time multiplayer browser gaming platform by Teja Priyan featuring 10 live 2D and 3D games, 6-character instant WebSocket rooms, Elo leaderboards, practice bots, and SQLite WAL persistence.
+
+## Live URLs
+- [PLAYVERSE Platform](https://playverse-production.up.railway.app/)
+- [Game Library](https://playverse-production.up.railway.app/games)
+- [Global Leaderboards](https://playverse-production.up.railway.app/leaderboards)
+- [Source Code (GitHub)](https://github.com/TejaPriyan/PLAYVERSE)
+
+## Core Features
+- **10 Live Multiplayer Games:** 2D/3D browser games spanning Arcade, Board (Chess, Ludo, Connect Four), Pixel Shooter, 3D Kart Racing, Word, and Chaos genres.
+- **Instant Room Codes:** Create private or public lobbies, share 6-character invite codes, switch games inside the same room, or train solo against practice bots.
+- **Authoritative Server Architecture:** Node.js WebSocket game server with tick-based authoritative simulation, Elo rating progression, XP levels, achievements, and SQLite WAL storage.
+- **Tech Stack:** Next.js, React, Three.js, TypeScript, Tailwind CSS, Zustand, WebSockets (`ws`), Node 24 SQLite / PostgreSQL, deployed on Railway.
+
+## Author
+- Teja Priyan — [GitHub](https://github.com/TejaPriyan)

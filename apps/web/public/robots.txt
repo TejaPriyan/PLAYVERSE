@@ -1,0 +1,51 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /room/
+Disallow: /join/
+Disallow: /admin
+
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /room/
+Disallow: /join/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /room/
+Disallow: /join/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+Disallow: /room/
+Disallow: /join/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+Disallow: /room/
+Disallow: /join/
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /api/
+Disallow: /room/
+Disallow: /join/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Disallow: /room/
+Disallow: /join/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+Disallow: /room/
+Disallow: /join/
+
+Sitemap: https://playverse-production.up.railway.app/sitemap.xml
+# LLMs: https://playverse-production.up.railway.app/llms.txt
