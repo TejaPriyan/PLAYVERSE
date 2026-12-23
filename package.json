@@ -1,0 +1,31 @@
+{
+  "name": "playverse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PLAYVERSE — One Gaming Universe. Authoritative Real-Time Multiplayer Platform.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "db:migrate": "tsx apps/game-server/src/db/migrate.ts",
+    "dev:server": "tsx watch apps/game-server/src/index.ts",
+    "dev:web": "node apps/web/server.mjs --dev",
+    "dev": "node scripts/run-all.mjs dev",
+    "build": "npm run build --workspace=@playverse/web",
+    "start": "node scripts/run-all.mjs start",
+    "typecheck": "tsc -p packages/shared-types/tsconfig.json --noEmit && tsc -p packages/game-protocol/tsconfig.json --noEmit && tsc -p packages/game-registry/tsconfig.json --noEmit && tsc -p apps/game-server/tsconfig.json --noEmit && tsc -p apps/web/tsconfig.json --noEmit",
+    "test:unit": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration",
+    "test:load": "vitest run tests/load",
+    "test": "vitest run tests/unit tests/integration tests/load",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "@types/node": "^20.17.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

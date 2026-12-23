@@ -1,0 +1,11 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "paths": {
+      "@playverse/shared-types": ["../../packages/shared-types/src/index.ts"],
+      "@playverse/game-protocol": ["../../packages/game-protocol/src/index.ts"],
+      "@playverse/game-registry": ["../../packages/game-registry/src/index.ts"]
+    }
+  },
+  "include": ["src/**/*.ts"]
+}

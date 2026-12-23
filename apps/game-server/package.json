@@ -1,0 +1,25 @@
+{
+  "name": "@playverse/game-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "migrate": "tsx src/db/migrate.ts"
+  },
+  "dependencies": {
+    "@playverse/game-protocol": "*",
+    "@playverse/game-registry": "*",
+    "@playverse/shared-types": "*",
+    "better-sqlite3": "^11.7.0",
+    "chess.js": "^1.0.0-beta.8",
+    "pg": "^8.13.1",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/pg": "^8.11.10",
+    "@types/ws": "^8.5.13"
+  }
+}
