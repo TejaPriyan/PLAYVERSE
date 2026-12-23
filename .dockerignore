@@ -1,0 +1,12 @@
+node_modules/
+apps/web/.next/
+.git/
+tests/
+playwright-report/
+test-results/
+data/*.db
+data/*.db-*
+.env
+.env.*
+!.env.example
+*.log
